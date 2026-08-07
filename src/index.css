@@ -183,6 +183,7 @@ select {
   background: var(--primary);
   color: #fff;
 }
+
 .btn-primary:hover:not(:disabled) {
   background: var(--primary-hover);
 }
@@ -192,6 +193,7 @@ select {
   border-color: var(--border-strong);
   color: var(--ink);
 }
+
 .btn-secondary:hover:not(:disabled) {
   border-color: var(--ink);
 }
@@ -200,6 +202,7 @@ select {
   background: var(--danger);
   color: #fff;
 }
+
 .btn-danger:hover:not(:disabled) {
   background: var(--danger-hover);
 }
@@ -209,6 +212,7 @@ select {
   color: var(--primary);
   padding: 8px 10px;
 }
+
 .btn-ghost:hover:not(:disabled) {
   background: var(--primary-tint);
 }
@@ -236,11 +240,23 @@ select {
   grid-template-columns: 90px 1.3fr 1.5fr 1fr 1fr auto;
   gap: 12px;
   align-items: start;
+  align-items: center;
 }
 
 @media (max-width: 900px) {
   .form-grid {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr
+  }
+
+  .field-submit {
+    display: flex;
+    align-items: center;
   }
 }
 
@@ -313,6 +329,7 @@ th.sortable {
   cursor: pointer;
   user-select: none;
 }
+
 th.sortable:hover {
   color: var(--ink);
 }
@@ -398,10 +415,12 @@ tbody tr.editing td {
   width: 100%;
   background: var(--surface);
 }
+
 .edit-cell input[aria-invalid='true'],
 .edit-cell select[aria-invalid='true'] {
   border-color: var(--danger);
 }
+
 .edit-cell .field-error {
   white-space: normal;
   max-width: 160px;
@@ -536,6 +555,7 @@ tbody tr.editing td {
   white-space: nowrap;
   border: 0;
 }
+
 /* src/App.css मध्ये add करा */
 .error-text {
   color: #d32f2f;
@@ -548,6 +568,7 @@ input[aria-invalid="true"],
 select[aria-invalid="true"] {
   border: 1px solid #d32f2f;
 }
+
 .sr-only {
   position: absolute;
   width: 1px;
